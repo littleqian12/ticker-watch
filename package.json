@@ -1,0 +1,12 @@
+{
+  "name": "ticker-watch",
+  "version": "0.1.0",
+  "description": "A股/港美股 AI 异动摘要工具 — 定时抓取 + LLM 生成每日异动摘要",
+  "type": "module",
+  "bin": {
+    "tw": "./bin/tw.js"
+  },
+  "private": true,
+  "keywords": ["stock", "market", "A股", "美股", "异动"],
+  "license": "MIT"
+}
